@@ -1,16 +1,21 @@
-## Hi there 👋
+Halo, saya Fahri Faqih Ari Fadhel (iampahri13-dev) 👋
 
-<!--
-**iampahri13-dev/iampahri13-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Saya adalah seorang AI Web Developer yang berfokus pada pembuatan dan pengembangan website modern menggunakan bantuan teknologi kecerdasan buatan (AI).
 
-Here are some ideas to get you started:
+🚀 Tentang Saya
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Nama Lengkap: Fahri Faqih Ari Fadhel
+• Username: iampahri13
+• Fokus Utama: AI-Assisted Web Development, Pembuatan Website Cepat, & Eksplorasi Teknologi Web
+• Status: Terbuka untuk kolaborasi dan proyek pembuatan website
+
+🛠️ Keahlian & Pendekatan Kerja
+
+• Membangun tampilan dan fungsionalitas website secara efisien dengan alur kerja berbasis AI (AI-driven workflow).
+• Mengubah ide dan konsep menjadi halaman web yang responsif dan siap pakai.
+• Mengelola dan memublikasikan proyek web melalui GitHub & GitHub Pages.
+
+📫 Hubungi Saya
+
+• GitHub: github.com/iampahri13
+• Website / Portofolio: (Isi dengan link GitHub Pages atau media sosialmu di sini)
