@@ -13,7 +13,7 @@ markdown
 
 ### 🧑‍💻 `about_me.js`
 
-javascript
+```javascript
 const fahri = {
   fullName: "Fahri Faqih Ari Fadhel",
   aliases: ["iampahri13", "iampahri13-dev", "pahrixski"],
@@ -53,3 +53,4 @@ Saya adalah seorang AI Web Developer yang berfokus pada pembuatan dan pengembang
 
   ✨ Dibangun dengan kode & bantuan AI oleh Fahri Faqih Ari Fadhel
 
+```
