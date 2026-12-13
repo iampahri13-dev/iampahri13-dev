@@ -1,56 +1,29 @@
-markdown
-<div align="center">
+👋 Halo, Saya Fahri Faqih Ari Fadhel
 
-# 👋 Halo, saya Fahri Faqih Ari Fadhel
-### `AI Web Developer` • `@iampahri13-dev` • `pahrixski`
+AI Web Developer • @iampahri13-dev • pahrixski
+"Mengubah ide dan konsep menjadi website modern yang responsif dan siap pakai melalui alur kerja berbasis kecerdasan buatan (AI)."
 
-[![Website](https://img.shields.io/badge/Portfolio-pahriixski.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://pahriixski.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-iampahri13--dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iampahri13-dev)
+✨ Tentang Saya
 
-</div>
+Saya adalah seorang AI Web Developer yang berfokus pada pembuatan dan pengembangan website modern menggunakan bantuan teknologi AI. Dengan menggabungkan kreativitas desain dan efisiensi AI-driven workflow, saya membangun halaman web yang cepat, rapi, dan fungsional.
+• Nama Lengkap: Fahri Faqih Ari Fadhel
+• Identitas Online: iampahri13 / iampahri13-dev / pahrixski
+• Status: Terbuka untuk kolaborasi & proyek pembuatan website
 
----
-
-### 🧑‍💻 `about_me.js`
-
-```javascript
-const fahri = {
-  fullName: "Fahri Faqih Ari Fadhel",
-  aliases: ["iampahri13", "iampahri13-dev", "pahrixski"],
-  role: "AI Web Developer",
-  focus: [
-    "AI-Assisted Web Development",
-    "Rapid Web Prototyping",
-    "Modern & Responsive UI"
-  ],
-  deployment: ["GitHub", "Vercel", "GitHub Pages"],
-  openForCollaboration: true
-};
-Gunakan kode dengan hati-hati.
-
-🚀 Tentang Saya
-
-Saya adalah seorang AI Web Developer yang berfokus pada pembuatan dan pengembangan website modern menggunakan bantuan teknologi kecerdasan buatan (AI). Saya menggabungkan kreativitas desain dengan efisiensi AI-driven workflow untuk mengubah ide menjadi halaman web yang responsif dan siap pakai.
-
-🛠️ Keahlian & Pendekatan Kerja
-
-• ⚡ AI-Driven Workflow: Membangun struktur kode dan tampilan website secara cepat dan efisien dengan bantuan AI.
-• 🎨 Responsive Web Design: Mengubah konsep menjadi antarmuka web yang rapi di desktop maupun perangkat mobile.
-• 🌐 Cloud Deployment: Mengelola repositori kode di GitHub dan memublikasikan website secara langsung melalui Vercel & GitHub Pages.
-
-🧰 Tech Stack & Tools
+🛠️ Keahlian & Teknologi
 
 
+Bidang	Fokus & Perangkat
+AI Web Development
+	Pembuatan struktur kode, desain antarmuka, dan prototyping cepat berbantuan AI
+Teknologi Web
+	HTML5, CSS3, JavaScript, Responsive Web Design
+Deployment & Hosting
+	GitHub, Vercel, GitHub Pages
 
 
+🌐 Temukan & Hubungi Saya
 
-
-
-📫 Hubungi & Temukan Saya
-
-• 🌐 Website / Portofolio: pahriixski.vercel.app
-• 🐙 GitHub: github.com/iampahri13-dev
-
-  ✨ Dibangun dengan kode & bantuan AI oleh Fahri Faqih Ari Fadhel
-
-```
+• Website Portofolio: pahriixski.vercel.app
+• Profil GitHub: github.com/iampahri13-dev
+Dibangun dan dikelola oleh Fahri Faqih Ari Fadhel.
